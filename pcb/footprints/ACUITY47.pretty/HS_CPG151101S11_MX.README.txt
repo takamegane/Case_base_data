@@ -1,0 +1,13 @@
+HS_CPG151101S11_MX.step  (Kailh CPG151101S11 MX hot-swap socket)
+
+Source:  marbastlib by ebastler (https://github.com/ebastler/marbastlib)
+         3dmodels/HS_CPG151101S11_MX.step
+License: CERN Open Hardware Licence Version 2 - Permissive (CERN-OHL-P-2.0)
+         See the LICENSE file in the source repository.
+
+Used unmodified as the 3D model for MX_Hotswap_1U and MX_Hotswap_2U_Reverse.
+Footprint 3D settings: offset (4.815, 6.7508, -3.45) mm, rotate (0, 0, 180).
+ - Rotation + XY offset put the two plastic pegs exactly on the 3.0 mm holes
+   at (-3.81, -2.54) and (2.54, -5.08), with the body relief facing the
+   switch centre hole.
+ - Z offset puts the solder tabs on the bottom copper (board thickness 1.6 mm).
